@@ -1,8 +1,7 @@
 {
-  "name": "zig-mcp-server",
+  "name": "@iflow-mcp/zig-mcp-server",
   "version": "0.2.0",
   "description": "Modern Zig AI 10x dev assistant with comprehensive build system support",
-  "private": true,
   "type": "module",
   "bin": {
     "zig-mcp-server": "./build/index.js"
